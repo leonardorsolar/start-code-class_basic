@@ -1,0 +1,21 @@
+# Ignorar arquivos compilados
+*.class
+
+# Ignorar diretórios de build comuns
+bin/
+build/
+out/
+
+# Ignorar arquivos gerados pelo IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Ignorar arquivos gerados pelo Eclipse
+.project
+.classpath
+.settings/
+
+# Ignorar arquivos temporários do sistema
+.DS_Store
+Thumbs.db
